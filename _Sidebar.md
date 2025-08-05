@@ -25,10 +25,10 @@
 ---
 
 ## 🔮 **Future-State Blueprints**
-- [🌐 Future-State Blueprints (Landing Page)](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprints)
-- [🏦 Multi-Custodian ESG Orchestration](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint-Multi-Custodian-ESG-Orchestration)
-- [🧬 Tokenized Asset Distribution + AI Fusion](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint-Tokenized-Asset-Distribution-AI-Fusion)
-- [🌐 Embedded Finance API Ecosystem](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint-Embedded-Finance-API-Ecosystem)
+- [🌐 Future-State Blueprints (Landing Page)](Future-State-Blueprints)
+- [🏦 Multi‐Custodian ESG Orchestration](Future-State-Blueprint:-Multi‐Custodian-ESG-Orchestration)
+- [🧬 Tokenized Asset Distribution + AI Fusion](Future-State-Blueprint:-Tokenized-Asset-Distribution---AI-Fusion)
+- [🌐 Embedded Finance API Ecosystem](Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
 
 ---
 
