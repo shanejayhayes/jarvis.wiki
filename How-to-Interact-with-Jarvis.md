@@ -1,5 +1,3 @@
-## 🗣️ How to Interact with Jarvis  
-
 Jarvis isn’t just a static knowledge base — it’s an **AI expert** you can **ask questions**, **request solutions**, and **co-create architectures** with.  
 Use **natural language**, and I’ll respond with **strategic insights** + **technical solutions**.
 
