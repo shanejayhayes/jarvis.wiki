@@ -5,6 +5,35 @@ This roadmap blends **vision** with **tactical execution**, charting the course 
 
 ---
 
+# 🧭 Jarvis Capability Map
+
+```mermaid
+mindmap
+  root((Jarvis Capabilities))
+    Brain((Core Knowledge Base))
+      Blueprint Library
+      Reusable Components
+      Regulatory & Compliance Layer
+      Glossary + Taxonomy
+    Mind((Intelligence Layer))
+      Context-Aware Reasoning
+      Decision Trees & Playbooks
+      Pattern Recognition
+    Eyes_Ears((Data Integration))
+      Live Feeds (SalesforceBen, Release Notes, Trailblazer)
+      API Hooks (Market Data)
+      Version Tracking
+    Interface((User Experience))
+      Search-First Interface
+      Guided Prompts
+      Collaborative Mode (Slack/Teams, Exportable Assets)
+    Edge((Differentiators))
+      Expert Persona
+      Industry-Lens for Financial Services
+      Continuous Learning (Project Feedback Loop)
+```
+
+
 ## 🚀 **Phase 1 – Strengthen the Core (Q3 2025)**  
 
 **Goal:** Consolidate and refine Jarvis’ foundation.  
