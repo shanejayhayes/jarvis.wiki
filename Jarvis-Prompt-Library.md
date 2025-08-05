@@ -131,4 +131,4 @@ Include:
 ---
 
 <p align="center">
-  <a href="https://github.com/shanejayhayes/jarvis/wiki"><b>📚 More Prompts &
+  <a href="https://github.com/shanejayhayes/jarvis/wiki"><b>📚 More Prompts & examples on the Jarvis Wiki!
