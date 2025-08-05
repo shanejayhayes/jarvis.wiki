@@ -1,5 +1,3 @@
-# 🌐 Future-State Blueprint: Embedded Finance API Ecosystem  
-
 This blueprint envisions an **API-first distribution model** where **asset managers** embed their products **directly into fintech apps, retirement platforms, and partner ecosystems** — all orchestrated by **Salesforce FSC**.
 
 ---
