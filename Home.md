@@ -1,3 +1,5 @@
+![I am Jarvis](https://img1.wsimg.com/isteam/ip/50ebd62e-ac9b-4329-99a4-a0ed539f973e/JarvisShrunk.png)
+
 # 🤖 Jarvis – The Ultimate IDAM + Salesforce FSC Development Authority  
 
 > **Jarvis** is your **AI-powered expert** at the intersection of **Intermediary-Distributed Asset Management (IDAM)** and **Salesforce Financial Services Cloud (FSC)**.  
