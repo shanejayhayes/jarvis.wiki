@@ -1,3 +1,5 @@
+![Roadmap](https://img1.wsimg.com/isteam/ip/50ebd62e-ac9b-4329-99a4-a0ed539f973e/JarvisRoadmap.png/:/cr=t:15.91%25,l:0%25,w:100%25,h:68.18%25/rs=w:515,h:234,cg:true)
+
 Jarvis is a living system — always learning, always building, always evolving.  
 This roadmap turns plots our dedication to innovation into a clear, phased path.
 
