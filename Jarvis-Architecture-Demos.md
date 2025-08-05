@@ -24,13 +24,14 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    Dev[Developer Commit] --> CI[CI Server (Copado/Gearset)]
-    CI -->|Run Unit Tests| QA[QA Sandbox]
-    QA -->|Compliance Check| Sec[Security/Compliance Gate]
-    Sec -->|Approved| Prod[Production Deployment]
+    Dev[Developer Commit] --> CI["CI Server (Copado & Gearset)"]
+    CI -->|Run Unit Tests| QA["QA Sandbox"]
+    QA -->|Compliance Check| Sec["Security & Compliance Gate"]
+    Sec -->|Approved| Prod["Production Deployment"]
     Sec -->|Failed| Dev
-    QA -->|Audit Logs| Reg[Regulatory Audit Storage]
+    QA -->|Audit Logs| Reg["Regulatory Audit Storage"]
 ```
+
 
 ---
 
