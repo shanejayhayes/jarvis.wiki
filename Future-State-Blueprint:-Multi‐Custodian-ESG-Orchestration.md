@@ -1,5 +1,3 @@
-# 🏦 Future-State Blueprint: Multi-Custodian ESG Orchestration  
-
 This blueprint demonstrates how **asset managers** can achieve **real-time ESG compliance, transparency, and engagement** while aggregating data from **multiple custodians** — powered by **Salesforce FSC + AI + event-driven integration**.
 
 ---
