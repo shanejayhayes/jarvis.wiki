@@ -5,6 +5,16 @@
 
 ---
 
+# 🚀 Welcome to the Jarvis Wiki  
+
+Navigate by topic:  
+- 🏦 [IDAM Strategy](IDAM/Strategy)  
+- ☁️ [Salesforce FSC](Salesforce/Architecture)  
+- 🤖 [AI & Predictive Models](AI/Predictive-Sales)  
+- 🧬 [Future Trends](Future/)  
+
+---
+
 ## 🧩 **What is Jarvis?**
 
 Jarvis is an **AI knowledge engine** and **solution accelerator** for:
