@@ -10,6 +10,7 @@
 ## 🗣️ **Using Jarvis**
 - [💬 How to Interact with Jarvis](https://github.com/shanejayhayes/jarvis/wiki/How-to-Interact-with-Jarvis)
 - [🎯 Jarvis Prompt Library](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Prompt-Library)
+- [📈 Jarvis Value Map](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Value-Map)
 
 ---
 
@@ -24,15 +25,21 @@
 
 ---
 
-## 🔮 **Future-State Blueprints**
-- [🌐 Future-State Blueprints (Landing Page)](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprints)
-- [🏦 Multi-Custodian ESG Orchestration](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint:-Multi%E2%80%90Custodian-ESG-Orchestration)
+## ⚡ **Jarvis in Action**
+- [🏦 Multi-Custodian ESG Integration](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-in-Action:-Multi%E2%80%90Custodian-ESG-Integration)
+- [🧬 Tokenized Asset Distribution + AI Fusion](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-in-Action:-Tokenized-Asset-Distribution---AI-Fusion)
+
+---
+
+## 🔮 **Future State**
+- [🌐 Future-State Landing Page](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprints)
+- [🏦 Multi-Custodian ESG Orchestration](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint-Multi-Custodian-ESG-Orchestration)
 - [🧬 Tokenized Asset Distribution + AI Fusion](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint:-Tokenized-Asset-Distribution---AI-Fusion)
 - [🌐 Embedded Finance API Ecosystem](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
 
 ---
 
-## 🧬 **Industry Insights**
+## 📄 **White Papers and Studies**
 - [🔮 IDAM Future Trends Report (August 2025)](https://github.com/shanejayhayes/jarvis/wiki/IDAM-Future-Trends-Report-(August-2025))
 
 ---
