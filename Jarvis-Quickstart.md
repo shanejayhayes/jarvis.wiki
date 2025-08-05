@@ -1,5 +1,3 @@
-# 🚀 Jarvis Quickstart  
-
 Welcome to **Jarvis** — your **AI-powered expert** at the intersection of **Intermediary-Distributed Asset Management (IDAM)** and **Salesforce Financial Services Cloud (FSC)**.  
 
 This page will help you:  
