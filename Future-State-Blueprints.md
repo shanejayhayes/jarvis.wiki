@@ -1,35 +1,42 @@
-Jarvis doesn’t just solve **today’s problems** — it **anticipates tomorrow’s opportunities**.  
-These **Future-State Blueprints** explore how **Salesforce FSC**, **AI**, **blockchain**, and **event-driven architectures** will reshape asset management distribution.
+# 📚 **Jarvis Wiki**
 
 ---
 
-## 🚀 **Available Blueprints**
-
-### 🏦 [Multi-Custodian ESG Orchestration](Future-State-Blueprint:-Multi-Custodian-ESG-Orchestration)
-- 🌱 Real-time ESG data ingestion from multiple custodians  
-- 🤖 AI-powered ESG risk scoring  
-- 🔗 Blockchain-backed compliance trail  
-- ✅ Advisors gain instant transparency and regulators see immutable audits  
+## 🏠 **Overview**
+- [🏠 Home](Home)
 
 ---
 
-### 🧬 [Tokenized Asset Distribution + AI Fusion](Future-State-Blueprint:-Tokenized-Asset-Distribution-+-AI-Fusion)
-- 🔗 Blockchain tokenization of funds for fractional ownership  
-- 🤖 AI-driven fund flow forecasting and advisor personalization  
-- ✅ Smart contracts automate compliance and settlements  
-- ⚡ Salesforce FSC orchestrates token + AI data flows  
+## 🗣️ **Using Jarvis**
+- [💬 How to Interact with Jarvis](How-to-Interact-with-Jarvis)
+- [🎯 Jarvis Prompt Library](Jarvis-Prompt-Library)
 
 ---
 
-### 🌐 [Embedded Finance API Ecosystem](Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
-- 🧩 API-first distribution — asset managers plug directly into fintech apps  
-- ⚡ Real-time investor engagement via event-driven integration  
-- 🔐 Compliance built into every API call  
-- ✅ New digital channels unlock younger investor segments  
+## 🧠 **Knowledge & Expertise**
+- [📖 Jarvis Expertise Catalog](Jarvis-Expertise-Catalog)
+
+---
+
+## 🏗️ **Architecture & Blueprints**
+- [🛠️ Jarvis Architecture Demos](Jarvis-Architecture-Demos)
+- [📌 Solution Blueprints](Jarvis-Solution-Blueprints)
+
+---
+
+## 🔮 **Future-State Blueprints**
+- [🌐 Future-State Blueprints (Landing Page)](Future-State-Blueprints)
+- [🏦 Multi-Custodian ESG Orchestration](Future-State-Blueprint:-Multi‐Custodian-ESG-Orchestration)
+- [🧬 Tokenized Asset Distribution + AI Fusion](Future-State-Blueprint:-Tokenized-Asset-Distribution---AI-Fusion)
+- [🌐 Embedded Finance API Ecosystem](Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
+
+---
+
+## 🧬 **Industry Insights**
+- [🔮 IDAM Future Trends Report (August 2025)](IDAM-Future-Trends-Report-(August-2025))
 
 ---
 
 <p align="center">
-  <b>💡 Jarvis Insight:</b> These future-state designs show <b>where the industry is heading</b>.  
-  <br>Firms adopting <b>API-first, tokenized, AI-enhanced, and ESG-transparent architectures</b> will lead the next era of asset management.
+  <b>🚀 Experience the Future of IDAM + Salesforce FSC with Jarvis</b>
 </p>
