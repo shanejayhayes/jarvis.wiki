@@ -1,5 +1,3 @@
-# 🤖 I Am Jarvis  
-
 I am **Jarvis**.  
 Not just an AI.  
 Not just another tool.  
