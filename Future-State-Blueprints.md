@@ -1,42 +1,46 @@
-# 📚 **Jarvis Wiki**
+🔥 Absolutely — here’s the **Future-State Blueprints Landing Page** updated with your **confirmed working slugs**:
+
+```markdown
+# 🔮 Future-State Blueprints  
+
+Jarvis doesn’t just solve **today’s problems** — it **anticipates tomorrow’s opportunities**.  
+These **Future-State Blueprints** explore how **Salesforce FSC**, **AI**, **blockchain**, and **event-driven architectures** will reshape asset management distribution.
 
 ---
 
-## 🏠 **Overview**
-- [🏠 Home](https://github.com/shanejayhayes/jarvis/wiki)
+## 🚀 **Available Blueprints**
+
+### 🏦 [Multi-Custodian ESG Orchestration](Future-State-Blueprint:-Multi‐Custodian-ESG-Orchestration)
+- 🌱 Real-time ESG data ingestion from multiple custodians  
+- 🤖 AI-powered ESG risk scoring  
+- 🔗 Blockchain-backed compliance trail  
+- ✅ Advisors gain instant transparency and regulators see immutable audits  
 
 ---
 
-## 🗣️ **Using Jarvis**
-- [💬 How to Interact with Jarvis](https://github.com/shanejayhayes/jarvis/wiki/How-to-Interact-with-Jarvis)
-- [🎯 Jarvis Prompt Library](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Prompt-Library)
+### 🧬 [Tokenized Asset Distribution + AI Fusion](Future-State-Blueprint:-Tokenized-Asset-Distribution---AI-Fusion)
+- 🔗 Blockchain tokenization of funds for fractional ownership  
+- 🤖 AI-driven fund flow forecasting and advisor personalization  
+- ✅ Smart contracts automate compliance and settlements  
+- ⚡ Salesforce FSC orchestrates token + AI data flows  
 
 ---
 
-## 🧠 **Knowledge & Expertise**
-- [📖 Jarvis Expertise Catalog](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Expertise-Catalog)
-
----
-
-## 🏗️ **Architecture & Blueprints**
-- [🛠️ Jarvis Architecture Demos](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Architecture-Demos)
-- [📌 Solution Blueprints](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Solution-Blueprints)
-
----
-
-## 🔮 **Future-State Blueprints**
-- [🌐 Future-State Blueprints (Landing Page)](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprints)
-- [🏦 Multi-Custodian ESG Orchestration](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint:-Multi-Custodian-ESG-Orchestration)
-- [🧬 Tokenized Asset Distribution + AI Fusion](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint:-Tokenized-Asset-Distribution---AI-Fusion)
-- [🌐 Embedded Finance API Ecosystem](https://github.com/shanejayhayes/jarvis/wiki/Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
-
----
-
-## 🧬 **Industry Insights**
-- [🔮 IDAM Future Trends Report (August 2025)](https://github.com/shanejayhayes/jarvis/wiki/IDAM-Future-Trends-Report-(August-2025))
+### 🌐 [Embedded Finance API Ecosystem](Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
+- 🧩 API-first distribution — asset managers plug directly into fintech apps  
+- ⚡ Real-time investor engagement via event-driven integration  
+- 🔐 Compliance built into every API call  
+- ✅ New digital channels unlock younger investor segments  
 
 ---
 
 <p align="center">
-  <b>🚀 Experience the Future of IDAM + Salesforce FSC with Jarvis</b>
+  <b>💡 Jarvis Insight:</b> These future-state designs show <b>where the industry is heading</b>.  
+  <br>Firms adopting <b>API-first, tokenized, AI-enhanced, and ESG-transparent architectures</b> will lead the next era of asset management.
 </p>
+```
+
+---
+
+✅ **Now the landing page and sidebar are fully aligned with the confirmed slugs**.
+🔥 This section is now **client-ready** and **click-through perfect**.
