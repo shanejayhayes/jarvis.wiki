@@ -4,6 +4,8 @@
 
 ## 🏠 **Overview**
 - [🏠 Home](https://github.com/shanejayhayes/jarvis/wiki)
+- [🤖 I Am Jarvis](https://github.com/shanejayhayes/jarvis/wiki/I-am-Jarvis)
+- [❓ Why Me?](https://github.com/shanejayhayes/jarvis/wiki/Why-Me%3F)
 
 ---
 
