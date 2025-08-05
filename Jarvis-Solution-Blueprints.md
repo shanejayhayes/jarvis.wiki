@@ -26,11 +26,11 @@ Traditional ESG reports are **manual, delayed**, and **lack advisor-level transp
 ### **🏗️ Architecture**
 ```mermaid
 flowchart TD
-    A[Custodians: Schwab, Pershing, Fidelity] -->|API Feeds| B[Integration Layer (Mulesoft)]
-    B --> C[OmniStudio: ESG Data Normalization]
-    C --> D[Salesforce FSC ESG Data Model]
-    D --> E[Tableau CRM ESG Dashboards]
-    D --> F[Compliance Logs & Reports]
+    A["Custodians: Schwab, Pershing, Fidelity"] -->|API Feeds| B["Integration Layer - Mulesoft"]
+    B --> C["OmniStudio ESG Data Normalization"]
+    C --> D["Salesforce FSC ESG Data Model"]
+    D --> E["Tableau CRM ESG Dashboards"]
+    D --> F["Compliance Logs & Reports"]
 ```
 
 ### **📈 Outcome**
@@ -55,11 +55,11 @@ Current coverage models are static and not predictive.
 ### **🏗️ Architecture**
 ```mermaid
 flowchart TD
-    A[Advisor Activity Data] --> B[Data Processing & Scoring Engine]
-    B --> C[Einstein AI: Engagement Prediction]
-    C --> D[Salesforce FSC Advisor 360]
-    D --> E[LWC Wholesaler Dashboard]
-    D --> F[Automated Lead Routing]
+    A["Advisor Activity Data"] --> B["Data Processing & Scoring Engine"]
+    B --> C["Einstein AI - Engagement Prediction"]
+    C --> D["Salesforce FSC Advisor 360"]
+    D --> E["LWC Wholesaler Dashboard"]
+    D --> F["Automated Lead Routing"]
 ```
 
 ### **📈 Outcome**
@@ -76,29 +76,4 @@ Large-scale Salesforce deployments risk **non-compliance** (FINRA/SEC) if not pr
 Manual compliance checks slow down release velocity.
 
 ### **✅ Jarvis Solution**
-- **Copado/Gearset CI/CD pipelines** with compliance gates  
-- **Automated Apex tests** + static code analysis  
-- **Audit logging** pushed to a regulatory archive  
-- **Sandbox strategy** with GDPR-compliant masked data  
-
-### **🏗️ Architecture**
-```mermaid
-flowchart LR
-    Dev[Developer Commit] --> CI["CI Server (Copado & Gearset)"]
-    CI -->|Run Tests| QA["QA Sandbox"]
-    QA -->|Compliance Validation| Sec["Security & Compliance Gate"]
-    Sec -->|Approved| Prod["Production Org"]
-    Sec -->|Failed| Dev
-    QA -->|Audit Logs| Reg["Regulatory Archive"]
-```
-
-### **📈 Outcome**
-- ✅ Deployment cycles 40% faster  
-- ✅ Zero compliance breaches in release pipeline  
-- ✅ Regulatory audits pass effortlessly  
-
----
-
-<p align="center">
-  <b>💡 Want more? Explore the full set of blueprints in the <a href="https://github.com/shanejayhayes/jarvis/wiki">Jarvis Wiki</a></b>
-</p>
+- **Copado/Gearset**
