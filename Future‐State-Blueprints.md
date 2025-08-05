@@ -1,5 +1,3 @@
-# 🔮 Future-State Blueprints  
-
 Jarvis doesn’t just solve **today’s problems** — it **anticipates tomorrow’s opportunities**.  
 These **Future-State Blueprints** explore how **Salesforce FSC**, **AI**, **blockchain**, and **event-driven architectures** will reshape asset management distribution.
 
