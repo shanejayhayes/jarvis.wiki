@@ -1,5 +1,3 @@
-# 🎯 Jarvis Prompt Library  
-
 Use these prompts to **unlock Jarvis’s full power**. Click to expand each category.
 
 ---
