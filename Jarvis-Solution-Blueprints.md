@@ -76,4 +76,29 @@ Large-scale Salesforce deployments risk **non-compliance** (FINRA/SEC) if not pr
 Manual compliance checks slow down release velocity.
 
 ### **✅ Jarvis Solution**
-- **Copado/Gearset**
+- **Copado/Gearset CI/CD pipelines** with compliance gates  
+- **Automated Apex tests** + static code analysis  
+- **Audit logging** pushed to a regulatory archive  
+- **Sandbox strategy** with GDPR-compliant masked data  
+
+### **🏗️ Architecture**
+```mermaid
+flowchart LR
+    Dev["Developer Commit"] --> CI["CI Server - Copado & Gearset"]
+    CI -->|Run Tests| QA["QA Sandbox"]
+    QA -->|Compliance Validation| Sec["Security & Compliance Gate"]
+    Sec -->|Approved| Prod["Production Org"]
+    Sec -->|Failed| Dev
+    QA -->|Audit Logs| Reg["Regulatory Archive"]
+```
+
+### **📈 Outcome**
+- ✅ Deployment cycles 40% faster  
+- ✅ Zero compliance breaches in release pipeline  
+- ✅ Regulatory audits pass effortlessly  
+
+---
+
+<p align="center">
+  <b>💡 Want more? Explore the full set of blueprints in the <a href="https://github.com/shanejayhayes/jarvis/wiki">Jarvis Wiki</a></b>
+</p>
