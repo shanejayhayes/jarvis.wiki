@@ -1,4 +1,4 @@
-# 📚 **Jarvis Wiki**
+# 📚 **I am Jarvis**
 
 ---
 
@@ -26,9 +26,9 @@
 
 ## 🔮 **Future-State Blueprints**
 - [🌐 Future-State Blueprints (Landing Page)](Future-State-Blueprints)
-- [🏦 Multi-Custodian ESG Orchestration](Future-State-Blueprint:-Multi-Custodian-ESG-Orchestration)
-- [🧬 Tokenized Asset Distribution + AI Fusion](Future-State-Blueprint:-Tokenized-Asset-Distribution-+-AI-Fusion)
-- [🌐 Embedded Finance API Ecosystem](Future-State-Blueprint:-Embedded-Finance-API-Ecosystem)
+- [🏦 Multi-Custodian ESG Orchestration](Future-State-Blueprint-Multi-Custodian-ESG-Orchestration)
+- [🧬 Tokenized Asset Distribution + AI Fusion](Future-State-Blueprint-Tokenized-Asset-Distribution-AI-Fusion)
+- [🌐 Embedded Finance API Ecosystem](Future-State-Blueprint-Embedded-Finance-API-Ecosystem)
 
 ---
 
