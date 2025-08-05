@@ -1,5 +1,3 @@
-# 📈 Jarvis Client Value Map  
-
 Jarvis is not just technology — it’s a **business growth engine**.  
 This page maps **Jarvis capabilities** to **real business outcomes** and **measurable KPIs**.
 
