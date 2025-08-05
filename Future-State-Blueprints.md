@@ -1,6 +1,3 @@
-🔥 Absolutely — here’s the **Future-State Blueprints Landing Page** updated with your **confirmed working slugs**:
-
-```markdown
 # 🔮 Future-State Blueprints  
 
 Jarvis doesn’t just solve **today’s problems** — it **anticipates tomorrow’s opportunities**.  
@@ -38,9 +35,3 @@ These **Future-State Blueprints** explore how **Salesforce FSC**, **AI**, **bloc
   <b>💡 Jarvis Insight:</b> These future-state designs show <b>where the industry is heading</b>.  
   <br>Firms adopting <b>API-first, tokenized, AI-enhanced, and ESG-transparent architectures</b> will lead the next era of asset management.
 </p>
-```
-
----
-
-✅ **Now the landing page and sidebar are fully aligned with the confirmed slugs**.
-🔥 This section is now **client-ready** and **click-through perfect**.
