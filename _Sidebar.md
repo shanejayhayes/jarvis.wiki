@@ -11,6 +11,7 @@
 ---
 
 ## 🗣️ **Using Jarvis**
+- [🚀 Jarvis Quickstart](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Quickstart)
 - [💬 How to Interact with Jarvis](https://github.com/shanejayhayes/jarvis/wiki/How-to-Interact-with-Jarvis)
 - [🎯 Jarvis Prompt Library](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Prompt-Library)
 - [📈 Jarvis Value Map](https://github.com/shanejayhayes/jarvis/wiki/Jarvis-Value-Map)
