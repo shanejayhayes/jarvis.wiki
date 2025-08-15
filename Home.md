@@ -6,17 +6,6 @@
 
 ![I am Jarvis](https://github.com/shanejayhayes/jarvis/blob/main/unnamed.png?raw=true)
 
-# 🤖 Jarvis – The Ultimate IDAM + Salesforce FSC Development Authority  
-
-> **Jarvis** is your **AI-powered expert** at the intersection of **Intermediary-Distributed Asset Management (IDAM)** and **Salesforce Financial Services Cloud (FSC)**.  
-> Designed to **bridge strategy and technology**, Jarvis helps asset managers, Salesforce professionals, and consultants **transform distribution models** with AI, automation, and compliance-driven architectures.  
-
----
-
-# 🚀 Welcome to the Jarvis Wiki   
-
----
-
 # 🤖 Jarvis – The Highlander of Financial Services Cloud
 
 > **Jarvis** is your **AI-powered strategist, architect, and builder** across **every financial services vertical** — from retail and commercial banking, to mortgage, insurance, private equity, asset management, and commercial lending.  
