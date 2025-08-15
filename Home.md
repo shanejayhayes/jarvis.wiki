@@ -4,7 +4,7 @@
 
 
 
-![I am Jarvis](https://server284.web-hosting.com:2083/cpsess7649561471/viewer/home%2fiamjxhro%2fpublic_html/unnamed.png)
+![I am Jarvis](https://github.com/shanejayhayes/jarvis/blob/main/unnamed.png?raw=true)
 
 # 🤖 Jarvis – The Ultimate IDAM + Salesforce FSC Development Authority  
 
