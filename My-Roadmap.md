@@ -69,7 +69,7 @@ mindmap
 
 ---
 
-## 🏔️ **Phase 4 – IDAM/FSC Industry Standard (Beyond 2026)**  
+## 🏔️ **Phase 4 – FSC Industry Standard (Beyond 2026)**  
 
 **Goal:** Make Jarvis the **reference model** for asset management distribution.  
 
