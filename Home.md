@@ -143,5 +143,3 @@ flowchart TD
     C -->|Automation| D[Workflow Actions + Alerts + Reports]
     D -->|Insights| E[Improved KPIs: NIM, AUM, Loss Ratios, ESG Adoption]
 ```
-
-![](https://img1.wsimg.com/isteam/ip/50ebd62e-ac9b-4329-99a4-a0ed539f973e/JarvisRoadmap.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1280,h:853)
